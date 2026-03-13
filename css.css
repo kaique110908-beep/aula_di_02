@@ -1,0 +1,33 @@
+body{
+    /*no body eu controlo a pagina toda*/
+    font-family: Arial, Helvetica, sans-serif; /* fonte da pagina toda */
+    background-color: silver /*cor de fundo da pagina*/;
+color: black /*cor da fonte*/;
+
+
+}
+
+header{
+    background-color: red;
+    color: whitesmoke;
+    padding: 50px;
+
+}
+main{
+    background-color: whitesmoke;
+    padding: auto;
+
+}
+ footer{
+    background-color: dimgray
+    color:  white;
+    height: 100 px; /*altura do componente*/
+    padding: 50px;
+ }
+a{
+     color: white
+    padding: 5px; /*espaço entre as margens;
+   
+    } 
+
+    
